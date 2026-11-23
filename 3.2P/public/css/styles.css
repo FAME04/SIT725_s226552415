@@ -1,0 +1,35 @@
+.navbar-size {
+  width: 95%;
+  margin: 0 auto;
+}
+
+.main-body {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(#cbd5e1 1px, transparent 1px),
+    radial-gradient(#e2e8f0 1px, #f8fafc 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+  color: #263238;
+  min-height: calc(100vh - 64px);
+  padding-bottom: 40px;
+}
+
+.materialboxed-image {
+  margin: 16px auto;
+  height: 320px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.click-me-button {
+  margin-top: 24px;
+  margin-bottom: 32px;
+}
+
+.card-reveal,
+.card-reveal .card-title,
+.card-reveal p {
+  color: #263238;
+}
