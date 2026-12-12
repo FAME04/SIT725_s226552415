@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Books Catalogue - s226552415</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Books Catalogue developed by s226552415</h1>
+    <p class="prompt-text">Browse books or test server-side validation by creating and updating records:</p>
+
+    <div class="actions-bar">
+      <button id="get-books-btn" class="btn">Get all books</button>
+    </div>
+
+    <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+    <ul id="books-list" class="books-list"></ul>
+
+    <section id="book-details" class="book-details hidden">
+      <h2>Selected Book Details</h2>
+      <p><strong>ID:</strong> <span id="detail-id"></span></p>
+      <p><strong>Title:</strong> <span id="detail-title"></span></p>
+      <p><strong>Author:</strong> <span id="detail-author"></span></p>
+      <p><strong>Year:</strong> <span id="detail-year"></span></p>
+      <p><strong>Genre:</strong> <span id="detail-genre"></span></p>
+      <p><strong>Summary:</strong> <span id="detail-summary"></span></p>
+      <p><strong>Price (AUD):</strong> <span id="detail-price"></span></p>
+    </section>
+
+    <div class="forms-grid">
+      <section class="form-card">
+        <h2>Add New Book (POST)</h2>
+        <form id="create-book-form">
+          <label for="create-id">Book ID</label>
+          <input type="text" id="create-id" placeholder="e.g. b6" />
+
+          <label for="create-title">Title</label>
+          <input type="text" id="create-title" placeholder="e.g. Dune" />
+
+          <label for="create-author">Author</label>
+          <input type="text" id="create-author" placeholder="e.g. Frank Herbert" />
+
+          <label for="create-year">Year (1450–2026)</label>
+          <input type="text" id="create-year" placeholder="e.g. 1965" />
+
+          <label for="create-genre">Genre</label>
+          <select id="create-genre">
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Classic">Classic</option>
+            <option value="Historical Fiction">Historical Fiction</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Biography">Biography</option>
+            <option value="History">History</option>
+            <option value="Technology">Technology</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <label for="create-price">Price (AUD)</label>
+          <input type="text" id="create-price" placeholder="e.g. 24.99" />
+
+          <label for="create-summary">Summary (min 10 chars)</label>
+          <textarea id="create-summary" rows="3" placeholder="Enter a brief summary..."></textarea>
+
+          <button type="submit" class="btn">Create Book</button>
+        </form>
+      </section>
+
+      <section class="form-card">
+        <h2>Update Selected Book (PUT)</h2>
+        <form id="update-book-form">
+          <label for="update-id">Book ID (Immutable)</label>
+          <input type="text" id="update-id" readonly placeholder="Click a book above first" />
+
+          <label for="update-title">Title</label>
+          <input type="text" id="update-title" />
+
+          <label for="update-author">Author</label>
+          <input type="text" id="update-author" />
+
+          <label for="update-year">Year (1450–2026)</label>
+          <input type="text" id="update-year" />
+
+          <label for="update-genre">Genre</label>
+          <select id="update-genre">
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Classic">Classic</option>
+            <option value="Historical Fiction">Historical Fiction</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Biography">Biography</option>
+            <option value="History">History</option>
+            <option value="Technology">Technology</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <label for="update-price">Price (AUD)</label>
+          <input type="text" id="update-price" />
+
+          <label for="update-summary">Summary (min 10 chars)</label>
+          <textarea id="update-summary" rows="3"></textarea>
+
+          <button type="submit" class="btn">Update Book</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

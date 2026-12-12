@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+}
+
+.prompt-text {
+  margin-bottom: 1rem;
+  color: #495057;
+}
+
+.actions-bar {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background-color: #1f2937;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #374151;
+}
+
+.status-banner {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+  border: 1px solid transparent;
+}
+
+.status-banner.success {
+  background-color: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.status-banner.error {
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.books-list {
+  list-style: none;
+  margin-bottom: 1.25rem;
+}
+
+.books-list li {
+  padding: 0.7rem 1rem;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.books-list li:hover {
+  background-color: #f1f3f5;
+}
+
+.books-list li.active {
+  border-color: #1f2937;
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.book-details {
+  padding: 1.25rem;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+  margin-bottom: 1.5rem;
+}
+
+.book-details p {
+  margin-bottom: 0.4rem;
+}
+
+.forms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 700px) {
+  .forms-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-card {
+  padding: 1.25rem;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #fcfcfd;
+}
+
+.form-card label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  font-family: inherit;
+}
+
+.form-card input[readonly] {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.hidden {
+  display: none;
+}
